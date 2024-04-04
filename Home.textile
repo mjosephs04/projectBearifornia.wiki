@@ -11,6 +11,6 @@ Mark Josephs | Design Engineer
 Oliver Liu | Project Manager
 Willie Brown | Design Engineer
 
-URL to your Trello Board: https://trello.com/b/Zb2Gubag/hotel-bearifornia
+URL to Trello Board: https://trello.com/b/Zb2Gubag/hotel-bearifornia
 
-URL to your group repository: you're on it!! but here it is:   https://github.com/mjosephs04/projectBearifornia.git
+URL to group repository: you're on it!! but here it is:   https://github.com/mjosephs04/projectBearifornia.git
