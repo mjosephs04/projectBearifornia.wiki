@@ -14,3 +14,9 @@ Willie Brown | Design Engineer
 URL to Trello Board: https://trello.com/b/Zb2Gubag/hotel-bearifornia
 
 URL to group repository: you're on it!! but here it is:   https://github.com/mjosephs04/projectBearifornia.git
+
+URL for:
+* Demonstration of Hotel Bearifornia
+* Status Summary
+* ZIP file of Iteration 2 implementation
+https://mega.nz/folder/VKt0kKBA#731Da8wCcIWaWq6kK3R5eA
