@@ -52,6 +52,7 @@ git clone https://github.com/mjosephs04/projectBearifornia.git
 Open the `pom.xml` file as a project. When prompted, agree to import Maven dependencies.
 
 ## Usage
+Make sure that the correct pom.xml file is loaded as a Maven project--> it should be the pom.xml file that is contained within the "spring-boot" package.
 
 Run the backend from `spring-boot/src/main/java/springboot/Application`.
 
