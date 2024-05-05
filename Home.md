@@ -22,20 +22,15 @@ Willie Brown | Design Engineer |
 
 * Iteration 2 implementation: https://mega.nz/folder/VKt0kKBA#731Da8wCcIWaWq6kK3R5eA
 
+## Iteration 3
 
-ITERATION 3 - FINAL DEMO
-----------------------------------------
-Jan Jasa - https://youtu.be/hz-uQA-lRos
-
-Jacob Celis - https://youtu.be/5PzthgRQN-g
-
-Mark Josephs - https://youtu.be/RERB-GVBggk
-
-Catherine Arlinghaus -- https://youtu.be/gaw110qVmFc
-
-Willie Brown -- https://youtu.be/nU70xvhIeUs
-
-Oliver Liu -- https://youtu.be/WHxDDfHvUI8
+### Individual Contributor Demos:
+* Jan Jasa: https://youtu.be/hz-uQA-lRos
+* Jacob Celis: https://youtu.be/5PzthgRQN-g
+* Mark Josephs: https://youtu.be/RERB-GVBggk
+* Catherine Arlinghaus: https://youtu.be/gaw110qVmFc
+* Willie Brown: https://youtu.be/nU70xvhIeUs
+* Oliver Liu: https://youtu.be/WHxDDfHvUI8
 
 ITERATION 3 DOCUMENT
 ----------------------------------------
@@ -52,7 +47,6 @@ git clone https://github.com/mjosephs04/projectBearifornia.git
 Open the `pom.xml` file as a project. When prompted, agree to import Maven dependencies.
 
 ## Usage
-Make sure that the correct pom.xml file is loaded as a Maven project--> it should be the pom.xml file that is contained within the "spring-boot" package.
 
 Run the backend from `spring-boot/src/main/java/springboot/Application`.
 
