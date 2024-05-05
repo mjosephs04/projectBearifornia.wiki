@@ -28,7 +28,7 @@ Willie Brown | Design Engineer |
 * Jan Jasa: https://youtu.be/hz-uQA-lRos
 * Jacob Celis: https://youtu.be/5PzthgRQN-g
 * Mark Josephs: https://youtu.be/RERB-GVBggk
-* Catherine Arlinghaus: https://youtu.be/gaw110qVmFc
+* Catherine Arlinghaus: https://youtu.be/zGFl3UR3NJA
 * Willie Brown: https://youtu.be/nU70xvhIeUs
 * Oliver Liu: https://youtu.be/WHxDDfHvUI8
 
@@ -52,6 +52,7 @@ Open the `pom.xml` file as a project. When prompted, agree to import Maven depen
 ## Usage
 
 Run the backend from `spring-boot/src/main/java/springboot/Application`.
+Make sure that the correct pom.xml is added as a maven project-- it is the one that is within the spring-boot folder.
 
 Navigate to the front end directory and run the React app with `npm`:
 
