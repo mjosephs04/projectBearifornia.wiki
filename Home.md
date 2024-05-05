@@ -13,17 +13,14 @@ Oliver Liu | Project Manager
 Willie Brown | Design Engineer |
 
 
-## Treloo Board and Repository
+## Trello Board and Repository
 
 * Trello Board: https://trello.com/b/Zb2Gubag/hotel-bearifornia
 * Repository: https://github.com/mjosephs04/projectBearifornia.git
 
+## Iteration 2
 
-URL for:
-* Demonstration of Hotel Bearifornia
-* Status Summary
-* ZIP file of Iteration 2 implementation
-https://mega.nz/folder/VKt0kKBA#731Da8wCcIWaWq6kK3R5eA
+* Iteration 2 implementation: https://mega.nz/folder/VKt0kKBA#731Da8wCcIWaWq6kK3R5eA
 
 
 ITERATION 3 - FINAL DEMO
