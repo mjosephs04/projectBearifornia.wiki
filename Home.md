@@ -37,6 +37,9 @@ Containing updated artifacts, one-page summary of contributions, and a user inst
 * PDF: https://mega.nz/file/oTUXyILB#qZBAbP8fq263MYluDRXcOrVFIKvpa_YSmH4MXSy22NQ
 * Google Docs: https://docs.google.com/document/d/1MJBKYEVkoobktQROJgSg_uxpzeMkNYyPPCbMdeWz5AM/edit?usp=sharing
 
+### Project .zip File
+https://mega.nz/file/lMZ2RIZC#4NdtEIswjCTC97Yvm3oo9zlkTHyJcEr4HmejOzoPRyQ
+
 ## Installation
 
 ```
