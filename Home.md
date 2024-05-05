@@ -1,4 +1,6 @@
-#Welcome to the projectBearifornia wiki!
+# projectBearifornia
+
+Welcome to the projectBearifornia wiki!
 
 ## Team Roles
 Team **Hotel Bearifornia**
