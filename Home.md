@@ -32,11 +32,10 @@ Willie Brown | Design Engineer |
 * Willie Brown: https://youtu.be/nU70xvhIeUs
 * Oliver Liu: https://youtu.be/WHxDDfHvUI8
 
-ITERATION 3 DOCUMENT
-----------------------------------------
-Below are the links to our final iteration3 document, containing updated artifacts, one-page summary of contributions, and a user installation/guide.
-PDF DOWNLOAD: https://mega.nz/file/oTUXyILB#qZBAbP8fq263MYluDRXcOrVFIKvpa_YSmH4MXSy22NQ
-VIEW ONLY VERSION: https://docs.google.com/document/d/1MJBKYEVkoobktQROJgSg_uxpzeMkNYyPPCbMdeWz5AM/edit?usp=sharing
+### Final Document
+Containing updated artifacts, one-page summary of contributions, and a user installation/guide.
+* PDF DOWNLOAD: https://mega.nz/file/oTUXyILB#qZBAbP8fq263MYluDRXcOrVFIKvpa_YSmH4MXSy22NQ
+* VIEW ONLY: https://docs.google.com/document/d/1MJBKYEVkoobktQROJgSg_uxpzeMkNYyPPCbMdeWz5AM/edit?usp=sharing
 
 ## Installation
 
