@@ -1,13 +1,16 @@
-Welcome to the projectBearifornia wiki!
+#Welcome to the projectBearifornia wiki!
 
-Hotel Bearifornia
+## Team Roles
+Team **Hotel Bearifornia**
 
-Catherine Arlinghaus: Requirements Engineer
-Jacob Celis: Project Librarian
-Jan Jasa: Quality Assurance
-Mark Josephs: Design Engineer
-Oliver Liu: Project Manager
-Willie Brown: Design Engineer
+Member | Role |
+--- | --- |
+Catherine Arlinghaus | Requirements Engineer |
+Jacob Celis | Project Librarian |
+Jan Jasa | Quality Assurance |
+Mark Josephs | Design Engineer |
+Oliver Liu | Project Manager
+Willie Brown | Design Engineer |
 
 
 URL to Trello Board: https://trello.com/b/Zb2Gubag/hotel-bearifornia
