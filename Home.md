@@ -1,5 +1,3 @@
-# projectBearifornia
-
 Welcome to the projectBearifornia wiki!
 
 ## Team Roles
@@ -15,8 +13,10 @@ Oliver Liu | Project Manager
 Willie Brown | Design Engineer |
 
 
-URL to Trello Board: https://trello.com/b/Zb2Gubag/hotel-bearifornia
-URL to repository: https://github.com/mjosephs04/projectBearifornia.git
+## Treloo Board and Repository
+
+* Trello Board: https://trello.com/b/Zb2Gubag/hotel-bearifornia
+* Repository: https://github.com/mjosephs04/projectBearifornia.git
 
 
 URL for:
