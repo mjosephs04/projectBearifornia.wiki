@@ -34,8 +34,8 @@ Willie Brown | Design Engineer |
 
 ### Final Document
 Containing updated artifacts, one-page summary of contributions, and a user installation/guide.
-* PDF DOWNLOAD: https://mega.nz/file/oTUXyILB#qZBAbP8fq263MYluDRXcOrVFIKvpa_YSmH4MXSy22NQ
-* VIEW ONLY: https://docs.google.com/document/d/1MJBKYEVkoobktQROJgSg_uxpzeMkNYyPPCbMdeWz5AM/edit?usp=sharing
+* PDF: https://mega.nz/file/oTUXyILB#qZBAbP8fq263MYluDRXcOrVFIKvpa_YSmH4MXSy22NQ
+* Google Docs: https://docs.google.com/document/d/1MJBKYEVkoobktQROJgSg_uxpzeMkNYyPPCbMdeWz5AM/edit?usp=sharing
 
 ## Installation
 
