@@ -39,7 +39,7 @@ Containing updated artifacts, one-page summary of contributions, and a user inst
 
 ### Project .zip File
 This is just the repository, but zipped.
-https://mega.nz/file/lMZ2RIZC#4NdtEIswjCTC97Yvm3oo9zlkTHyJcEr4HmejOzoPRyQ
+* https://mega.nz/file/lMZ2RIZC#4NdtEIswjCTC97Yvm3oo9zlkTHyJcEr4HmejOzoPRyQ
 
 ## Installation
 
